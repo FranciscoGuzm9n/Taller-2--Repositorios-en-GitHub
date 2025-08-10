@@ -31,6 +31,7 @@ def load_data():
 
     #se establece la columna time como índice
     df.set_index('time', inplace = True)
+    print("Se establece la columna time como índice")
 
     #Se retorna el DataFrame
     return df
