@@ -22,7 +22,8 @@ app.config.suppress_callback_exceptions = True
 # Load data from csv
 def load_data():
     
-    # To do: Completar la función
+    # To do: Completar la función modificación Carlos en repositorio compartido aaa
+    
     df = pd.read_csv('datos_energia.csv')
 
     #Se convierte la columna time a formato datetime
