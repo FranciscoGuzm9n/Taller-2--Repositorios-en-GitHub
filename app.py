@@ -27,6 +27,7 @@ def load_data():
 
     #Se convierte la columna time a formato datetime
     df['time'] = pd.to_datetime(df['time'])
+    print("Convierto la columna time a tipo date time")
 
     #se establece la columna time como índice
     df.set_index('time', inplace = True)
